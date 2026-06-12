@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO: אחרי חיבור דומיין סופי, להוסיף כאן:
+# Sitemap: https://your-domain.co.il/sitemap.xml

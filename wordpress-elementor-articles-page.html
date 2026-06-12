@@ -1,0 +1,335 @@
+<meta charset="UTF-8">
+<style>
+.ron-articles-page{--orange:#FF8A00;--black:#111111;--ink:#171717;--muted:#5f5b57;--line:#ebe5df;--paper:#fffaf7;--white:#ffffff;--soft:#f8f5f1;--shadow:0 22px 52px rgba(17,17,17,.12);--shadow-soft:0 14px 30px rgba(17,17,17,.07);--radius:12px;width:100vw;max-width:none;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);overflow-x:hidden;color:var(--ink);background:radial-gradient(circle at 10% 4%,rgba(255,138,0,.075),transparent 24rem),linear-gradient(180deg,#fff,var(--paper) 42%,#fff);font-family:Arial,"Noto Sans Hebrew","Segoe UI",sans-serif;line-height:1.75;text-align:right;scroll-behavior:smooth}.ron-articles-page *,.ron-articles-page *::before,.ron-articles-page *::after{box-sizing:border-box}.ron-articles-page a{color:inherit}.ron-articles-page img{display:block;max-width:100%}.ron-articles-page .articles-header{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:18px clamp(18px,4vw,48px);background:rgba(255,255,255,.96);border-bottom:1px solid rgba(17,17,17,.08);box-shadow:0 10px 30px rgba(17,17,17,.06);position:sticky;top:0;z-index:20;backdrop-filter:blur(14px)}.ron-articles-page .brand{display:flex;align-items:center;gap:12px;text-decoration:none}.ron-articles-page .brand img{width:clamp(170px,18vw,280px);height:auto;max-height:74px;object-fit:contain;filter:drop-shadow(0 8px 18px rgba(0,0,0,.14))}.ron-articles-page .brand-text{display:grid;gap:0}.ron-articles-page .brand-text strong{font-size:1rem;line-height:1.2}.ron-articles-page .brand-text small{color:rgba(17,17,17,.62);font-size:.82rem}.ron-articles-page .header-link,.ron-articles-page .button{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:13px 22px;border-radius:999px;text-decoration:none;font-weight:900;transition:all .25s ease;cursor:pointer}.ron-articles-page .header-link{color:#111;background:#fff;border:1px solid rgba(17,17,17,.12);box-shadow:0 10px 24px rgba(17,17,17,.06)}.ron-articles-page .button{color:#111;background:linear-gradient(135deg,#ff9a1a 0%,#ff8a00 42%,#ff6a00 100%);border:1px solid rgba(255,255,255,.22);box-shadow:0 14px 35px rgba(255,106,0,.28),0 8px 18px rgba(17,17,17,.12)}.ron-articles-page .header-link:hover,.ron-articles-page .header-link:focus-visible,.ron-articles-page .button:hover,.ron-articles-page .button:focus-visible{transform:translateY(-2px)}.ron-articles-page .page-hero{position:relative;isolation:isolate;overflow:hidden;padding:clamp(58px,8vw,96px) 18px clamp(34px,5vw,58px);color:#fff;background-image:linear-gradient(90deg,rgba(10,10,10,.82),rgba(10,10,10,.58)),url("https://ronhubian.com/wp-content/uploads/2026/05/hero-women-outdoor.png.png");background-size:cover;background-position:center 42%;background-repeat:no-repeat}.ron-articles-page .container{width:min(100% - 36px,1120px);margin-inline:auto}.ron-articles-page .reading-container{width:min(100% - 36px,860px);margin-inline:auto}.ron-articles-page .section-kicker{margin:0 0 10px;color:var(--orange);font-size:.86rem;font-weight:900}.ron-articles-page h1,.ron-articles-page h2,.ron-articles-page h3,.ron-articles-page h4,.ron-articles-page p{margin-top:0}.ron-articles-page h1{max-width:14ch;margin-bottom:18px;font-size:clamp(2.25rem,6vw,4.25rem);line-height:1.08}.ron-articles-page .hero-text{max-width:760px;color:rgba(255,255,255,.82);font-size:clamp(1.05rem,2vw,1.28rem)}.ron-articles-page .article-nav{padding:clamp(24px,4vw,42px) 18px}.ron-articles-page .article-nav-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.ron-articles-page .article-nav a{display:flex;align-items:center;min-height:88px;padding:16px;color:#111;background:#fff;border:1px solid rgba(17,17,17,.08);border-radius:var(--radius);box-shadow:var(--shadow-soft);text-decoration:none;font-weight:900;line-height:1.35}.ron-articles-page .article-nav a:hover,.ron-articles-page .article-nav a:focus-visible{border-color:rgba(255,138,0,.42);box-shadow:0 16px 36px rgba(255,138,0,.16),var(--shadow-soft);transform:translateY(-2px)}.ron-articles-page .inline-article-library{display:grid;gap:clamp(24px,4vw,38px);padding:clamp(18px,4vw,42px) 0 clamp(54px,7vw,88px)}.ron-articles-page .embedded-article{display:grid;gap:14px;padding:clamp(24px,4vw,42px);background:linear-gradient(180deg,rgba(255,255,255,.99),rgba(255,250,245,.96));border:1px solid rgba(17,17,17,.08);border-radius:var(--radius);box-shadow:var(--shadow-soft);scroll-margin-top:120px}.ron-articles-page .embedded-article h3{margin:0;font-size:clamp(1.55rem,3.5vw,2.45rem);line-height:1.18;color:#111}.ron-articles-page .embedded-article h4{margin:14px 0 0;font-size:clamp(1.12rem,2vw,1.42rem);line-height:1.35;color:#111}.ron-articles-page .embedded-article p{margin:0;color:#292522;font-size:1.04rem;line-height:1.85}.ron-articles-page .embedded-article .section-kicker{margin:0;color:var(--orange)}.ron-articles-page [id^="article-"]{scroll-margin-top:120px}.ron-articles-page .final-articles-cta{padding:clamp(38px,6vw,70px) 18px;background:#111;color:#fff}.ron-articles-page .cta-card{display:grid;gap:18px;align-items:center;padding:clamp(24px,4vw,38px);background:radial-gradient(circle at 8% 0%,rgba(255,138,0,.14),transparent 20rem),linear-gradient(135deg,#161616,#241b13);border:1px solid rgba(255,138,0,.28);border-radius:var(--radius);box-shadow:0 22px 52px rgba(0,0,0,.22)}.ron-articles-page .cta-card h2{margin:0;font-size:clamp(1.55rem,4vw,2.7rem);line-height:1.16}.ron-articles-page .cta-card p{margin:0;color:rgba(255,255,255,.78)}@media (min-width:760px){.ron-articles-page .cta-card{grid-template-columns:1fr auto}.ron-articles-page .cta-card .button{justify-self:end}}@media (max-width:820px){.ron-articles-page .article-nav-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ron-articles-page .brand-text{display:none}}@media (max-width:560px){.ron-articles-page{width:100%;margin-left:0;margin-right:0}.ron-articles-page .articles-header{padding:12px 14px}.ron-articles-page .brand img{width:180px;max-height:58px}.ron-articles-page .header-link{min-height:46px;padding:10px 14px;font-size:.92rem}.ron-articles-page .page-hero{padding-top:42px}.ron-articles-page h1{font-size:clamp(2rem,10vw,2.75rem);max-width:12ch}.ron-articles-page .container,.ron-articles-page .reading-container{width:min(100% - 28px,860px)}.ron-articles-page .article-nav-grid{grid-template-columns:1fr}.ron-articles-page .article-nav a{min-height:auto}.ron-articles-page .embedded-article{padding:22px 18px}.ron-articles-page .embedded-article p{font-size:1rem;line-height:1.78}.ron-articles-page .button{width:100%}}
+/* article-toggle-premium-v1 */.ron-articles-page .page-hero h1{color:#fff;text-shadow:0 3px 22px rgba(0,0,0,.42)}.ron-articles-page .article-nav a{position:relative;isolation:isolate;cursor:pointer}.ron-articles-page .article-nav a.is-active{color:#111;border-color:rgba(255,138,0,.72);background:linear-gradient(135deg,rgba(255,255,255,1),rgba(255,247,237,.98));box-shadow:0 18px 42px rgba(255,106,0,.2),0 12px 30px rgba(17,17,17,.08);transform:translateY(-2px)}.ron-articles-page .article-nav a.is-active::before{content:"";position:absolute;inset-inline-start:16px;inset-block:16px;width:4px;border-radius:999px;background:var(--orange);box-shadow:0 0 16px rgba(255,138,0,.34)}.ron-articles-page .embedded-article{display:none;opacity:0;transform:translateY(10px)}.ron-articles-page .embedded-article.is-active{display:grid;opacity:1;transform:translateY(0);animation:articleReveal .28s ease both}.ron-articles-page .cta-card h2{color:#fff}.ron-articles-page .cta-card p{color:rgba(255,255,255,.82)}@keyframes articleReveal{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}@media (max-width:560px){.ron-articles-page .article-nav a.is-active::before{inset-inline-start:12px;inset-block:12px}.ron-articles-page .article-nav a{padding-inline-start:20px}}
+/* articles-hero-background-polish-v1 */
+.ron-articles-page .page-hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 18% 20%,rgba(255,138,0,.18),transparent 24rem),linear-gradient(180deg,rgba(0,0,0,.08),rgba(0,0,0,.28));pointer-events:none}
+.ron-articles-page .page-hero .container{position:relative;z-index:1}
+.ron-articles-page .page-hero .hero-text{color:rgba(255,255,255,.88);text-shadow:0 2px 16px rgba(0,0,0,.34)}
+@media (max-width:560px){.ron-articles-page .page-hero{padding:42px 18px 40px;background-position:center top}.ron-articles-page .page-hero .hero-text{font-size:1rem;line-height:1.65}}
+
+/* articles-mobile-friendly-premium-polish-v1 */
+@media (max-width:768px){.ron-articles-page{overflow-x:hidden;-webkit-text-size-adjust:100%}.ron-articles-page *{min-width:0}.ron-articles-page .articles-header{padding:12px 14px;gap:10px;flex-wrap:wrap}.ron-articles-page .brand img{width:min(48vw,210px);max-height:62px;object-fit:contain}.ron-articles-page .header-link,.ron-articles-page .button,.ron-articles-page .article-nav a{display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:48px;padding:14px 20px;line-height:1.24;cursor:pointer}.ron-articles-page .page-hero{padding:44px 18px 40px;background-position:center top}.ron-articles-page .page-hero h1{max-width:12ch;font-size:clamp(2rem,9.5vw,2.85rem);line-height:1.14;letter-spacing:0;color:#fff;text-wrap:balance}.ron-articles-page .hero-text{font-size:clamp(1rem,4vw,1.12rem);line-height:1.68;max-width:100%}.ron-articles-page .container,.ron-articles-page .reading-container{width:min(100% - 28px,860px)}.ron-articles-page .article-nav{padding:24px 14px}.ron-articles-page .article-nav-grid{gap:12px}.ron-articles-page .article-nav a{width:100%;min-height:54px;padding:15px 18px;font-size:1rem}.ron-articles-page .embedded-article{padding:clamp(20px,5vw,28px);border-radius:12px}.ron-articles-page .embedded-article h3{font-size:clamp(1.45rem,7vw,2rem);line-height:1.2;text-wrap:balance}.ron-articles-page .embedded-article h4{font-size:clamp(1.12rem,5vw,1.35rem);line-height:1.32}.ron-articles-page .embedded-article p{font-size:clamp(1rem,4vw,1.08rem);line-height:1.78}.ron-articles-page .cta-card{padding:24px 18px;gap:16px}.ron-articles-page .cta-card h2{font-size:clamp(1.55rem,7vw,2.2rem);line-height:1.16;text-wrap:balance}.ron-articles-page .cta-card .button{width:100%;max-width:360px;justify-self:stretch}
+}
+@media (max-width:680px){.ron-articles-page .article-nav-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){.ron-articles-page .articles-header{align-items:center}.ron-articles-page .brand-text{display:none}.ron-articles-page .brand img{width:min(58vw,190px);max-height:56px}.ron-articles-page .header-link{flex:1 1 100%;width:100%}.ron-articles-page .page-hero{padding-top:36px;padding-bottom:34px}.ron-articles-page .page-hero h1{font-size:clamp(1.9rem,10vw,2.45rem);max-width:11.5ch}.ron-articles-page .button{width:100%;max-width:100%}
+}
+
+/* article-library-premium-polish-v1 */
+.ron-articles-page .article-nav{padding:clamp(30px,5vw,56px) 18px 18px;background:linear-gradient(180deg,#fffaf7,#fff)}
+.ron-articles-page .article-nav-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,20px)}
+.ron-articles-page .article-nav a.article-nav-card{display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:10px;min-height:190px;padding:clamp(18px,2.4vw,26px);text-align:right;color:#111;background:linear-gradient(180deg,#fff,rgba(255,250,245,.96));border:1px solid rgba(17,17,17,.08);border-radius:16px;box-shadow:0 16px 40px rgba(17,17,17,.08);overflow:hidden}
+.ron-articles-page .article-nav a.article-nav-card:hover,.ron-articles-page .article-nav a.article-nav-card:focus-visible{border-color:rgba(255,138,0,.46);box-shadow:0 18px 44px rgba(255,106,0,.14),0 12px 28px rgba(17,17,17,.08);transform:translateY(-2px)}
+.ron-articles-page .article-nav a.article-nav-card.is-active{background:linear-gradient(135deg,#fff,rgba(255,246,235,.98));border-color:rgba(255,138,0,.72);box-shadow:0 20px 48px rgba(255,106,0,.18),0 12px 28px rgba(17,17,17,.08)}
+.ron-articles-page .article-nav-chip{display:inline-flex;align-items:center;min-height:28px;padding:5px 10px;color:#111;background:rgba(255,138,0,.13);border:1px solid rgba(255,138,0,.26);border-radius:999px;font-size:.82rem;font-style:normal;font-weight:900}
+.ron-articles-page .article-nav-card strong{font-size:clamp(1.16rem,2.2vw,1.45rem);line-height:1.25;color:#111}
+.ron-articles-page .article-nav-card span:not(.article-nav-chip){color:#625c56;font-size:1rem;line-height:1.55}
+.ron-articles-page .article-nav-card em{margin-top:auto;color:#111;font-style:normal;font-weight:900;border-bottom:2px solid rgba(255,138,0,.7)}
+.ron-articles-page .inline-article-library{padding-top:clamp(22px,4vw,44px)}
+.ron-articles-page .embedded-article{max-width:860px;margin-inline:auto;gap:16px;border-radius:18px;box-shadow:0 22px 54px rgba(17,17,17,.1)}
+.ron-articles-page .embedded-article h3{max-width:18ch;margin-bottom:4px}
+.ron-articles-page .embedded-article h4{margin-top:18px;color:#161616}
+.ron-articles-page .embedded-article p{max-width:68ch;line-height:1.88}
+.ron-articles-page .article-inline-cta{display:grid;gap:12px;margin-top:clamp(24px,4vw,38px);padding:clamp(20px,3vw,28px);background:linear-gradient(135deg,#151515,#221a12);border:1px solid rgba(255,138,0,.3);border-radius:16px;box-shadow:0 18px 44px rgba(17,17,17,.16);color:#fff}
+.ron-articles-page .article-inline-cta h4{margin:0;color:#fff;font-size:clamp(1.24rem,2.4vw,1.62rem)}
+.ron-articles-page .article-inline-cta p{margin:0;color:rgba(255,255,255,.8)}
+.ron-articles-page .article-inline-cta .button{width:max-content;max-width:100%;margin-top:4px}
+@media (max-width:820px){.ron-articles-page .article-nav-grid{grid-template-columns:1fr}.ron-articles-page .article-nav a.article-nav-card{min-height:auto}.ron-articles-page .embedded-article h3{max-width:100%}.ron-articles-page .article-inline-cta .button{width:100%;max-width:360px}}
+@media (max-width:560px){.ron-articles-page .article-nav{padding:24px 14px 10px}.ron-articles-page .article-nav a.article-nav-card{padding:20px 18px;border-radius:14px}.ron-articles-page .embedded-article{border-radius:14px}.ron-articles-page .article-inline-cta{padding:20px 18px;border-radius:14px}}
+
+/* article-table-support-v1 */
+.ron-articles-page .article-table{width:100%;border-collapse:collapse;margin:10px 0 16px;overflow:hidden;border-radius:12px;box-shadow:0 0 0 1px rgba(17,17,17,.08)}
+.ron-articles-page .article-table th,.ron-articles-page .article-table td{padding:12px 10px;border:1px solid rgba(17,17,17,.08);text-align:right;vertical-align:top;font-size:.98rem;line-height:1.55}
+.ron-articles-page .article-table th{background:rgba(255,138,0,.12);color:#111;font-weight:900}
+@media (max-width:560px){.ron-articles-page .article-table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}.ron-articles-page .article-table th,.ron-articles-page .article-table td{min-width:130px;font-size:.94rem}}
+</style>
+<div class="ron-articles-page" dir="rtl" lang="he">
+  <header class="articles-header" aria-label="ניווט עמוד מאמרים">
+    <a class="brand" href="https://ronhubian.com/elementor-9357/" aria-label="חזרה לעמוד הבית">
+      <img src="https://ronhubian.com/wp-content/uploads/2026/05/%D7%9C%D7%95%D7%92%D7%95-%D7%91%D7%9C%D7%99-%D7%A8%D7%A7%D7%A2.png" alt="Ron Fitness - רון חוביאן">
+      <span class="brand-text"><strong>רון חוביאן</strong><small>הבסיס של החטובות</small></span>
+    </a>
+    <a class="header-link" href="https://ronhubian.com/elementor-9357/">חזרה לעמוד הבית</a>
+  </header>
+  <main>
+    <section class="page-hero" aria-labelledby="articles-page-title">
+      <div class="container">
+        <p class="section-kicker">מאמרים</p>
+        <h1 id="articles-page-title">מאמרים לנשים עסוקות שרוצות להתחטב בלי לחיות בדיאטה</h1>
+        <p class="hero-text">תוכן קצר, ברור ופרקטי שיעזור לך להתמיד גם עם עבודה, ילדים, בית ועייפות.</p>
+      </div>
+    </section>
+    <nav class="article-nav" aria-label="ניווט פנימי בין מאמרים">
+      <div class="container article-nav-grid">
+        <a class="article-nav-card" href="#article-women-training-netanya">
+          <span class="article-nav-chip">אימוני נשים</span>
+          <strong>אימוני נשים בנתניה</strong>
+          <span>איך להתמיד גם עם ילדים, עבודה ועייפות בלי להתחיל מחדש כל שבוע.</span>
+          <em>קראי את המאמר</em>
+        </a>
+        <a class="article-nav-card" href="#article-gym-vs-women-training">
+          <span class="article-nav-chip">התמדה</span>
+          <strong>חדר כושר בנתניה או אימוני נשים</strong>
+          <span>מה באמת עוזר לנשים עסוקות להתחזק, להתחטב ולהישאר במסגרת.</span>
+          <em>קראי את המאמר</em>
+        </a>
+        <a class="article-nav-card" href="#article-busy-women-fitness">
+          <span class="article-nav-chip">חיטוב לנשים</span>
+          <strong>איך להתחטב ולהתחזק גם אם אין לך זמן</strong>
+          <span>מדריך קצר לבניית שגרת אימונים שמתאימה לעומס של החיים.</span>
+          <em>קראי את המאמר</em>
+        </a>
+        <a class="article-nav-card" href="#article-strength-training-women-netanya">
+          <span class="article-nav-chip">אימוני כוח</span>
+          <strong>אימוני כוח לנשים בנתניה</strong>
+          <span>למה יותר נשים בוחרות להתחזק במקום להתמקד רק בירידה במשקל.</span>
+          <em>קראי את המאמר</em>
+        </a>
+
+        <a class="article-nav-card" href="#article-achila-balayla-imunim-nashim-netanya">
+          <span class="article-nav-chip">תזונה לנשים</span>
+          <strong>אכילה בלילה אצל נשים בנתניה</strong>
+          <span>מדריך מעשי לנשים עסוקות שמגיעות לערב מרוקנות ורוצות יותר שליטה.</span>
+          <em>קראי את המאמר</em>
+        </a>
+        <a class="article-nav-card" href="#article-achila-regshit-netanya">
+          <span class="article-nav-chip">אכילה רגשית</span>
+          <strong>אכילה רגשית בלילה - איך נשים עסוקות יכולות לשבור את המעגל?</strong>
+          <span>איך נשים עסוקות יכולות לשבור את המעגל בלי עוד אשמה ובלי קיצוניות.</span>
+          <em>קראי את המאמר</em>
+        </a>
+
+        <a class="article-nav-card" href="#article-nashim-tzeirot-mul-bogrot">
+          <span class="article-nav-chip">אימונים לפי גיל</span>
+          <strong>נשים צעירות מול בוגרות - הבדלים באימונים, באכילה וביחס לגוף</strong>
+          <span>הבדלים באימונים, באכילה וביחס לגוף בין גיל 20 לגיל 40 ומעלה.</span>
+          <em>קראי את המאמר</em>
+        </a>
+      </div>
+    </nav>
+    <section class="articles-content" aria-label="מאמרים מלאים">
+      <div class="reading-container"><div class="inline-article-library" aria-label="כתבות מלאות">
+  <article class="embedded-article" id="article-women-training-netanya">
+    <p class="section-kicker">מאמר</p>
+    <h3>אימוני נשים בנתניה - איך סוף סוף להתמיד גם עם ילדים, עבודה ועייפות?</h3>
+    <p>אם חיפשת אימוני נשים בנתניה, כנראה שאת מכירה את הרגע הזה: יש מוטיבציה, יש החלטה להתחיל, ואז החיים נכנסים באמצע. ילדים, עבודה, בית ועייפות גורמים לאימון להידחק שוב לסוף הרשימה.</p>
+    <h4>הבעיה היא לא כוח רצון</h4>
+    <p>הרבה נשים חושבות שהן פשוט לא מתמידות. בפועל, ברוב המקרים הן מנסות להכניס לחיים שלהן מסגרת שלא באמת מתאימה לשבוע שלהן. אימון טוב לנשים עסוקות צריך להיות ברור, קבוע ונעים מספיק כדי לחזור אליו.</p>
+    <h4>למה מסגרת נשית עוזרת להתמיד?</h4>
+    <p>באימון נשים בלבד אין צורך להוכיח שום דבר. כל אחת מגיעה מהמקום שלה, עם הגוף שלה והקצב שלה. יש הדרכה, יש קבוצה קטנה, ויש תחושה שרואים אותך באמת.</p>
+    <p>אימוני הבוקר בספורטק היהלום, נתניה נבנו בדיוק בשביל זה: להתחזק, להתחטב ולבנות שגרה שאפשר להחזיק לאורך זמן, גם כשיש עומס בבית ובעבודה.</p>
+    <div class="article-inline-cta">
+      <h4>רוצה לבנות שגרת אימונים שמתאימה לחיים שלך?</h4>
+      <p>אם את רוצה להתחזק, להתחטב ולהתמיד בלי להתחיל כל פעם מחדש - אפשר להתחיל בצעד קטן.</p>
+      <a class="button" href="https://wa.me/972532260062">שלחי הודעה לרון</a>
+    </div>
+  
+  </article>
+  <article class="embedded-article" id="article-gym-vs-women-training">
+    <p class="section-kicker">מאמר</p>
+    <h3>חדר כושר בנתניה או אימוני נשים? מה באמת יעזור לך להתמיד</h3>
+    <p>הרבה נשים מחפשות חדר כושר בנתניה כי הן רוצות להרגיש טוב יותר בגוף. אבל אחרי כמה שבועות הן מגלות שלא תמיד קל להתמיד לבד, במיוחד כשאין תכנית ברורה או יחס אישי.</p>
+    <h4>מה חסר להרבה נשים בחדר כושר רגיל?</h4>
+    <p>בחדר כושר רגיל אפשר ללכת לאיבוד בין מכשירים, עומס וחוסר ודאות. לפעמים את מגיעה, לא בטוחה מה לעשות, ומסיימת בלי להרגיש שבאמת עשית משהו שמקדם אותך.</p>
+    <h4>מה שונה באימוני נשים?</h4>
+    <p>באימוני נשים בקבוצה קטנה יש שעה קבועה, הדרכה ברורה ואווירה שמאפשרת להתחיל בלי מבוכה. את לא צריכה להגיע מוכנה. את מגיעה, ואני מוביל אותך צעד אחרי צעד.</p>
+    <p>המטרה היא לא לבחור את האימון הכי קשוח, אלא למצוא מסגרת שגורמת לך לרצות לחזור. שם מתחילה התמדה אמיתית.</p>
+    <div class="article-inline-cta">
+      <h4>רוצה לבנות שגרת אימונים שמתאימה לחיים שלך?</h4>
+      <p>אם את רוצה להתחזק, להתחטב ולהתמיד בלי להתחיל כל פעם מחדש - אפשר להתחיל בצעד קטן.</p>
+      <a class="button" href="https://wa.me/972532260062">שלחי הודעה לרון</a>
+    </div>
+  
+  </article>
+  <article class="embedded-article" id="article-busy-women-fitness">
+    <p class="section-kicker">מאמר</p>
+    <h3>איך להתחטב ולהתחזק גם אם אין לך זמן? מדריך לנשים עסוקות</h3>
+    <p>אם את מרגישה שאין לך זמן להתאמן, את לא לבד. רוב הנשים העסוקות מנסות למצוא זמן בין עבודה, משפחה, סידורים ועייפות. לכן המסגרת צריכה להתאים לחיים שלך, לא להפך.</p>
+    <h4>לא צריך קיצוניות כדי להתחיל</h4>
+    <p>את לא חייבת להתאמן כל יום, לרוץ שעה או להפוך את כל התפריט. גם 2-4 אימונים בשבוע יכולים לעשות שינוי גדול כשיש רצף, הכוונה ואימון שמתאים לרמה שלך.</p>
+    <h4>למה אימוני כוח חשובים?</h4>
+    <p>אימוני כוח לנשים עוזרים לחטב, לחזק, לשפר יציבה ולהרגיש יותר אנרגיה ביום יום. הם לא נועדו לקרוע אותך, אלא לבנות גוף שמרגיש חזק ובטוח יותר.</p>
+    <p>באימוני הבוקר את מתחילה את היום עם שעה לעצמך. לפני שהיום נהיה עמוס, את כבר עשית משהו טוב לגוף ולראש.</p>
+    <div class="article-inline-cta">
+      <h4>רוצה לבנות שגרת אימונים שמתאימה לחיים שלך?</h4>
+      <p>אם את רוצה להתחזק, להתחטב ולהתמיד בלי להתחיל כל פעם מחדש - אפשר להתחיל בצעד קטן.</p>
+      <a class="button" href="https://wa.me/972532260062">שלחי הודעה לרון</a>
+    </div>
+  
+  </article>
+  <article class="embedded-article" id="article-strength-training-women-netanya">
+    <p class="section-kicker">מאמר</p>
+    <h3>אימוני כוח לנשים בנתניה - למה יותר נשים בוחרות להתחזק?</h3>
+    <p>יותר נשים מבינות שהמטרה היא לא רק לרדת במשקל. הן רוצות להתחזק, להתחטב, להרגיש אנרגטיות יותר ולחזור להרגיש טוב בגוף שלהן.</p>
+    <h4>אימוני כוח לא נועדו לנפח</h4>
+    <p>אחד החששות הנפוצים הוא שאימוני כוח יהפכו את הגוף לשרירי מדי. בפועל, אימוני כוח לנשים עוזרים לעצב את הגוף, לחזק את הבטן, לשפר יציבה ולתת תחושת ביטחון.</p>
+    <h4>למה זה מתאים לנשים עסוקות?</h4>
+    <p>כשיש מסגרת קבועה, קבוצה קטנה והדרכה אישית, הרבה יותר קל להתמיד. את לא צריכה לנחש מה לעשות, ולא צריכה להיות בכושר לפני שאת מתחילה.</p>
+    <p>הבסיס של החטובות נבנה לנשים שרוצות אימוני בוקר ברורים, חזקים ונעימים בספורטק היהלום, נתניה, עם אפשרות לשלב גם ליווי תזונה מותאם אישית.</p>
+    <div class="article-inline-cta">
+      <h4>רוצה לבנות שגרת אימונים שמתאימה לחיים שלך?</h4>
+      <p>אם את רוצה להתחזק, להתחטב ולהתמיד בלי להתחיל כל פעם מחדש - אפשר להתחיל בצעד קטן.</p>
+      <a class="button" href="https://wa.me/972532260062">שלחי הודעה לרון</a>
+    </div>
+  
+  </article>
+<article class="embedded-article" id="article-achila-balayla-imunim-nashim-netanya" data-slug="achila-balayla-imunim-nashim-netanya" data-meta-title="אכילה בלילה לנשים בנתניה" data-meta-description="אכילה בלילה מפרקת לך את הערב? מדריך חד לנשים עסוקות בנתניה עם פתרונות מעשיים, חטיפים חכמים וטיפים למתאמנות.">
+    <p class="section-kicker">מאמר</p>
+    <h3>אכילה בלילה אצל נשים בנתניה</h3>
+    <h4>איך זה תאכלס קורה בלילה</h4>
+    <p>אכילה בלילה אצל נשים עסוקות היא בדרך כלל לא בעיית “כוח רצון”, אלא תוצאה של יום ארוך: קפה במקום ארוחה, אימון שנדחה לערב, הילדים, העבודה, ואז ב־22:15 הגוף והראש מבקשים פיצוי. מה שעובד טוב יותר הוא סדר ארוחות, פיזור חלבון לאורך היום, ארוחת ערב אמיתית, ושגרת ערב שמורידה סטרס במקום להוסיף עוד אשמה.</p>
+    <p>לנשים שמתאמנות או רוצות להתחיל אימונים לנשים בנתניה, המטרה היא לא “לא לאכול אחרי 20:00”, אלא להגיע ללילה פחות מרוקנות ויותר מסודרות. אם יש רעב אמיתי, חטיף קטן עם חלבון יכול להיות בחירה חכמה יותר מעמידה מול הארון וחיפוש משהו מתוק.</p>
+    <h4>למה זה קורה דווקא לך</h4>
+    <p>אם חיפשת לאחרונה אימונים בנתניה, אימונים לנשים, אימונים לנשים בנתניה או אפילו חדר כושר בנתניה, כנראה שאת לא מחפשת רק לשרוף קלוריות. את מחפשת להרגיש שוב בשליטה על הגוף שלך. ואז מגיע הערב: סיימת להקלח את הילדים, קיפלת כביסה, פתחת רגע טלפון, ופתאום את במטבח. זה לא “חוסר משמעת”; הרבה פעמים זה פשוט פער אכילה של יום שלם, יחד עם עייפות ולחץ.</p>
+    <p>חשוב לדעת: לא כל ביס בלילה “הורס” את היום. הבעיה מתחילה כשכל הערב הופך לאכילה אוטומטית, בלי רעב אמיתי ובלי תחושת בחירה. לכן המטרה היא לא פחד מאוכל בלילה, אלא להגיע לערב קצת יותר מסודרת, רגועה ושבעה.</p>
+    <h4>מה באמת עובד לנשים שמתאמנות</h4>
+    <p>הפתרון הפרקטי ביותר לאכילה בלילה הוא לא להילחם ברעב ב־22:00, אלא למנוע את ההתרסקות כבר מ־16:00. לנשים שעושות אימונים לנשים או רוצות להתחיל, כדאי לבנות יום עם שלושה עוגנים: ארוחה מסודרת בצהריים, עוגן חלבון אחר הצהריים, וארוחת ערב אמיתית.</p>
+    <p>בערב עצמו, עבדי לפי כלל פשוט: אם אכלת מעט מדי כל היום, תאכלי ארוחת ערב; אם אכלת ארוחת ערב מאוזנת ועדיין יש רעב פיזי, לכי על חטיף קטן עם חלבון; ואם זה בעיקר לחץ, תני קודם מענה ללחץ. שגרת ערב קצרה יכולה לשנות הרבה: לסגור מטבח, למלא בקבוק מים, לכתוב שלוש משימות למחר, לעמעם אורות, ולהניח טלפון מחוץ לחדר. גם תרגילי נשימה, כתיבה קצרה ביומן ו“סגירת היום” יכולים להפחית את הלחץ שמדליק אכילה רגשית.</p>
+    <h4>רעיונות מהירים לערב</h4>
+    <p>אם את חוזרת מאוחר מאימונים בנתניה או אחרי אימונים לנשים בנתניה ואין לך כוח “לבשל בריא”, שמרי בבית אפשרויות פשוטות, חלבוניות ולא דרמטיות:</p>
+    <table class="article-table"><thead><tr><th>אפשרות</th><th>קלוריות בקירוב</th><th>חלבון בקירוב</th></tr></thead><tbody><tr><td>יוגורט יווני טבעי 170 ג׳</td><td>100</td><td>17 ג׳</td></tr><tr><td>קוטג׳ 1% 150 ג׳ + מלפפון</td><td>108</td><td>19 ג׳</td></tr><tr><td>2 ביצים קשות + עגבניות שרי</td><td>147</td><td>13 ג׳</td></tr><tr><td>טונה במים 100 ג׳ + ירקות חתוכים</td><td>116</td><td>25.5 ג׳</td></tr><tr><td>סקיר 150 ג׳</td><td>120</td><td>15 ג׳</td></tr></tbody></table>
+    <p>הערכים בטבלה הם הערכות למנות ביתיות סטנדרטיות.</p>
+    <h4>בדיקה מהירה לפני שאת אוכלת בלילה</h4>
+    <p>רעב פיזי אחרי יום דל באוכל? בחרי ארוחת ערב אמיתית. רעב קל אחרי ארוחה מאוזנת? בחרי חטיף קטן עם חלבון. צורך במשהו מתוק אחרי יום עמוס? עצרי רגע, שתי מים, נשמי, ובדקי מה הגוף באמת מבקש.</p>
+    <h4>איך ממשיכים מכאן</h4>
+    <p>אם את מרגישה שאכילה בלילה חוזרת כמעט כל ערב, או שאת מתעוררת כדי לאכול ומרגישה אובדן שליטה, שווה לבדוק את זה מקצועית עם דיאטנית קלינית או רופא. לא כדי להיבהל, אלא כדי לקבל כלים שמתאימים לך ולשגרת החיים שלך.</p>
+    <p>רוצה מסגרת שעוזרת גם לערב, לא רק לאימון? הצטרפי לשיעורי כוח קבוצתיים לנשים בנתניה. רוצה פחות נשנושים ויותר תחושת שליטה? בואי לאימונים לנשים בנתניה עם שגרה שמחזיקה גם בחיים אמיתיים. רוצה להתחזק, להתחטב ולהרגיש טוב בגוף שלך? זה הזמן להתחיל אימונים לנשים בסביבה תומכת, חדה ולא שיפוטית.</p>
+  
+    <div class="article-inline-cta">
+      <h4>רוצה לבנות שגרת אימונים שמתאימה לחיים שלך?</h4>
+      <p>אם את רוצה להתחזק, להתחטב ולהתמיד בלי להתחיל כל פעם מחדש - אפשר להתחיל בצעד קטן.</p>
+      <a class="button" href="https://wa.me/972532260062">שלחי הודעה לרון</a>
+    </div>
+  </article>
+<article class="embedded-article" id="article-achila-regshit-netanya" data-slug="אכילה-רגשית-בלילה" data-meta-title="אכילה רגשית בלילה - לנשים עסוקות בנתניה" data-meta-description="נמאס לך מאכילה בלילה כשאת עצבנית או עייפה? כך נשים עסוקות בנתניה מנצחות את הרצון לנשנש, משפרות מצב רוח עם אימונים מותאמים ונחושות.">
+    <p class="section-kicker">מאמר</p>
+    <h3>אכילה רגשית בלילה - איך נשים עסוקות יכולות לשבור את המעגל?</h3>
+    <h4>למה זה קורה דווקא בערב?</h4>
+    <p>בזמן שאת במטבח בשעה 10 בלילה, כבר יודעת שאת לא באמת רעבה, אבל היד מתרוצצת למקרר כאילו יש לה כוח משיכה משלה. זה הרגע שבו תביני: זה לא אופי, זו תופעה שנקראת אכילה רגשית בלילה.</p>
+    <p>הגוף שלנו פועל על שעון ביולוגי שמכוון רעב ביום ושובע בלילה, אבל לחצים ועייפות יכולים לזרוק את הכול מאיזון. כשאנחנו לחוצות, הורמון הקורטיזול עולה והגוף מבקש יותר פחמימות מתוקות ושומניות. גם כשאנחנו עייפות בסוף היום, המוח מחפש דופמין מהיר, ולפעמים הקינוח נראה כמו הדרך הכי קצרה להרגיש קצת יותר טוב.</p>
+    <h4>מה ההבדל בין רעב רגשי ורעב פיזי?</h4>
+    <p>רעב פיזי מגיע בהדרגה ופתוח כמעט לכל מזון. רעב רגשי מגיע בפתאומיות: הוא מתעקש על מאכלי נוחות ספציפיים - בצק, שוקולד, נקניק או גלידה - ולא נרגע בלעדיהם.</p>
+    <p>אם אכלת לפני שעה ואת כבר מחפשת שוקולד אחרי מריבה עם חברה או אחרי יום עבודה מלחיץ, כנראה שזה רעב רגשי. זה לא בגלל “שאין לך כוח רצון”, אלא כי המוח מנסה להרגיש טוב עכשיו. המזונות שמושכים אותנו בשעות הקטנות הם לרוב עתירי סוכר ושומן, כי הם נותנים הסחה מיידית מהמתח.</p>
+    <h4>למה לצאת מהמעגל הזה?</h4>
+    <p>אכילה רגשית בלילה נותנת תחושת הפוגה רגעית, אבל מיד אחריה יכולים להגיע רגשי אשמה, כבדות וחוסר שובע אמיתי. בניגוד לאכילה בגלל רעב פיזי, כאן הגוף לא תמיד באמת קיבל את מה שהיה צריך.</p>
+    <p>לאורך זמן, אכילה רגשית בלילה יכולה להשפיע על האנרגיה בבוקר, על המשקל, ובעיקר על תחושת השליטה בהרגלי האוכל. הרבה נשים מתארות את זה כמעגל: יום עמוס, ערב מתיש, נשנוש, אשמה, ואז ניסיון “להתחיל מחדש” ביום שאחרי.</p>
+    <h4>איך נשבר המעגל?</h4>
+    <p>להבדיל בין רעבים: כשאת מרגישה פתאום קרייב, עצרי רגע ושאלי את עצמך: אכלתי ארוחה מאוזנת לפני שעתיים? מאיפה הרגש הזה הגיע? לפעמים עצירה של חצי דקה משנה את כל ההמשך.</p>
+    <p>להתמודד עם הרגש, לא עם המזון: במקום לפתוח את המקרר, נסי לשבת, לנשום כמה פעמים עמוקות, ולהבין מה את מרגישה. לפעמים זה חסך שינה, לפעמים סטרס של העבודה. אפשר לבחור לתת מקום לרגש או למצוא תחליף נחמה שאינו מזון: שיחה עם חברה טובה, 5 דקות של מוזיקה מרגיעה, עיסוי עצמי לצוואר או לפנים.</p>
+    <p>הרגלי אכילה מאוזנים ביום: הקפידי על ארוחות מסודרות עם חלבון וסיבים בכל ארוחה, כדי שהגוף לא יגיע ללילה בתחושת חוסר. לדוגמה, חזה עוף עם סלט וקטניות, או יוגורט עם גרנולה ופירות. כך רמות הסוכר בדם יציבות יותר, והלילה לא הופך לרגע שבו הגוף דורש פיצוי.</p>
+    <p>אימונים מרגיעים ומשחררים: פעילות גופנית משחררת אנדורפינים ומורידה סטרס. אימוני כוח קלים, אירובי מתון, הליכה מהירה או שיעור באימון נשים בנתניה יכולים לעזור להוריד לחץ, להעלות אנרגיה ולשפר שינה.</p>
+    <p>שינה מספקת: בלילה הגוף צריך לנוח. חוסר שינה יכול להגביר חשק למתוק. נסי לקבוע טיימר שמכבה מסכים שעה לפני השינה, לקרוא קצת או להאזין למדיטציה קלה. כך את מגיעה למיטה רגועה יותר ופחות עם כוונת לגלידריה.</p>
+    <p>הסרת פיתויים: אם את מוצאת את עצמך שוב ושוב ליד המקרר בלילה, נסי להרחיק מהבית את המזונות שמדליקים אותך במיוחד. לא מתוך מלחמה, אלא כדי להקל על עצמך. כשאנחנו לא רואות את האופציה, הרבה פעמים גם לא נלחמות בה.</p>
+    <h4>טיפים מעשיים להתמודדות</h4>
+    <p>תכנני אימון קבוע: קבעי יום בשבוע לשיעור כוח או אירובי, עדיף עם חברות. לדעת שאימוני נשים קבועים מחכים לך יכול להפחית סטרס ולהעביר אנרגיה למקום טוב יותר.</p>
+    <p>שתי מים לפני כל נשנוש: לפעמים הגוף מזהה צמא כרעב. אם את מרגישה שאת חייבת משהו, שתי מים, חכי 10 דקות, ובדקי אם עדיין יש צורך אמיתי לפני שאת פותחת קופסת עוגיות.</p>
+    <p>קחי שעה לעצמך: שני אימונים קצרים בשבוע של 30-40 דקות, או אפילו אימון בוקר קצר, יכולים להשפיע מאוד על הרגיעה. אימון קטן שמכניס תנועה ביום יכול להוריד עומס ולהפחית את הפיתוי של הלילה.</p>
+    <h4>20 מול 40 במבט על אכילה רגשית</h4>
+    <table class="article-table"><thead><tr><th>נשים צעירות</th><th>נשים בוגרות</th></tr></thead><tbody><tr><td>לחצים יום-יומיים כמו לימודים, תחילת קריירה וסיטואציות חברתיות.</td><td>לחצים מצטברים כמו משפחה, קריירה ארוכת שנים, עומס וגיל המעבר.</td></tr><tr><td>אכילה חברתית ונשנושים מול מסכים בסוף היום.</td><td>אכילת נחמה בסוף יום ארוך אחרי שחיקה ועייפות.</td></tr><tr><td>קצב מטבוליזם לרוב גבוה יותר, עם נטייה לחפש אימוני אירובי מגוונים.</td><td>חילוף חומרים איטי יותר, וצורך משמעותי יותר באימוני כוח סדירים לשימור שריר ועצם.</td></tr></tbody></table>
+    <h4>איך מתחילים?</h4>
+    <p>בכל פעם שאת מרגישה את היד מושטת לשוקולד בלילה, תזכרי: את לא לבד. זה הרגל שנוצר עם הזמן. היכולת שלך לשבור אותו מתחילה בצעד קטן אחד שעושה לך טוב.</p>
+    <p>בקבוצת נשים נעימה בנתניה את יכולה להתחיל יום חדש באנרגיה, או לשלב גם אימון קצר בבית. התמדה דווקא בחוזק ולא בקיצוניות יכולה לעזור לך לראות שהמעגל הזה מתחיל להישבר.</p>
+    <p>אם את רוצה להפוך את זה לשינוי אמיתי, הצטרפי לאימון כוח או אירובי בקבוצת אימון נשים בנתניה. קבלי את ההדרכה והתמיכה שאת צריכה, והתעוררי לבוקר הבא עם יותר ביטחון עצמי ופחות רגשות אשמה.</p>
+  
+    <div class="article-inline-cta">
+      <h4>רוצה לבנות שגרת אימונים שמתאימה לחיים שלך?</h4>
+      <p>אם את רוצה להתחזק, להתחטב ולהתמיד בלי להתחיל כל פעם מחדש - אפשר להתחיל בצעד קטן.</p>
+      <a class="button" href="https://wa.me/972532260062">שלחי הודעה לרון</a>
+    </div>
+  </article>
+</div>      </div>
+    </section>
+    <article class="embedded-article" id="article-nashim-tzeirot-mul-bogrot" data-slug="נשים-צעירות-מול-בוגרות" data-meta-title="נשים בגיל 20 vs נשים בנות 40 - אימונים והתמודדות" data-meta-description="האם את בחורה צעירה או אישה בוגרת? כל גיל מביא איתו אתגרים שונים באורח חיים. גלי מה ההבדלים במטרות האימון ובקצב המטבוליזם - איך להתאים אימונים ותזונה לפי גיל.">
+    <p class="section-kicker">מאמר</p>
+    <h3>נשים צעירות מול בוגרות - הבדלים באימונים, באכילה וביחס לגוף</h3>
+    <p>קשה להאמין, אבל בין האימונים והתפריט של אישה בת 25 לבין של אישה בת 45 יש הבדלים משמעותיים. גם אם שתיהן נשמעות כאילו מחפשות אותו דבר - קצת כוח, יותר אנרגיה, גוף חטוב יותר - מה שעומד מאחורי זה שונה לחלוטין.</p>
+    <p>נשים צעירות, בערך בגיל 20-30, נמצאות לרוב בשלב שבו הגוף מגיב מהר יותר לשינויים באימון ובתזונה. לכן הרבה פעמים הן מתמקדות בסיבולת, כושר אירובי מהנה, ריצה, קיקבוקס או מחול, כדי להוריד לחץ ולהרגיש טוב מהר.</p>
+    <p>לעומת זאת, נשים בנות 40 ומעלה רוצות לא רק אנרגיה, אלא גם לשמור על מסת השריר והעצם. עם השנים, הגוף עלול לאבד שריר ועצם מהר יותר, ולכן אימוני כוח מסודרים כמו אימון מעגל, קבוצות כוח ואימוני משקולות הופכים לחשובים במיוחד.</p>
+    <h4>לחץ ואכילה בכל גיל</h4>
+    <p>בנות ה-20 מפרקות פעמים רבות מתחים עזים כמו מבחנים, תחילת עבודה או מערכות יחסים בקצב גבוה. לפעמים זה מתבטא ברעב פתאומי, בינג׳ חד-פעמי אחרי יום לחוץ, או שתיית יין ונשנושים עם חברים בלילה.</p>
+    <p>לעומתן, נשים סביב גיל 40 חוות הרבה פעמים מתח מצטבר: שנים של קריירה, חינוך ילדים, עומס בבית ולעיתים גם שינויים הורמונליים. האכילה שלהן יכולה להפוך לנחמה יומיומית יותר, כמו “אני אוכלת משהו מתוק כל ערב כשהילדים ישנים”.</p>
+    <p>במילים אחרות, אצל צעירות זה יכול להיות פיצוי מהיר אחרי אירוע רגשי, ואצל נשים בוגרות זה עלול להפוך להרגל ממושך של חיפוש נחמה בסוף יום.</p>
+    <h4>טבלה: השוואה בין נשים 20-30 ו-40+</h4>
+    <table class="article-table"><thead><tr><th>נשים צעירות (20-30)</th><th>נשים בוגרות (40+)</th></tr></thead><tbody><tr><td>לחצים רגעיים: יום עבודה חדש, לימודים ומתחים חברתיים. לפעמים אכילה אחרי אירוע דרמטי או יום עמוס במיוחד.</td><td>לחצים מתמשכים: עבודה, תפקידים משפחתיים ושינויים הורמונליים. חיפוש נחמה בסוף יום מתיש.</td></tr><tr><td>רעב פתאומי: קצב מטבוליזם לרוב מהיר יותר, עם אכילה רגשית שמופיעה אחרי יום של חרדה או לחץ.</td><td>רעב עמוק: חילוף חומרים איטי יותר, עייפות מצטברת ונטייה לאכול יותר כשהאוכל נגיש.</td></tr><tr><td>אימונים מועדפים: אימוני אירובי מגוונים, שיעורי סטודיו, זומבה, פילאטיס או אימונים שנותנים תחושת הנאה מיידית.</td><td>אימונים מועדפים: אימוני כוח ועצימות מתונה, למשל חוגי אימון נשים בנתניה. חשוב לשלב 2-3 אימונים בשבוע כדי לשמור על מסת שריר ולהעלות תחושת כוח.</td></tr></tbody></table>
+    <h4>אימון ותזונה לפי גיל</h4>
+    <p>בנות צעירות יכולות לעיתים לראות תוצאות מהירות יותר בשינוי משקל וכושר. הן יכולות ליהנות מאימוני סיבולת רציפים יותר ומהתמקדות בחיטוב חזותי. אבל גם להן כדאי לשלב כוח: אימון כוח פעם או פעמיים בשבוע יכול לבנות בסיס טוב לעתיד.</p>
+    <p>גם בגיל צעיר חשוב לא לוותר על ארוחות סדירות. כשמדלגות על אוכל לאורך היום, קל להגיע לרעב פתאומי בלילה ולמצוא את עצמך מחפשת משהו מתוק או מהיר.</p>
+    <p>אצל נשים בנות 40 ומעלה, ההתמדה החשובה ביותר היא באימוני כוח: משקולות, גומיות, אימוני מעגל או עבודה עם משקל גוף. אימונים כאלה עוזרים לשמור על מסת שריר, לשפר תחושת יציבות, לתמוך במטבוליזם ולהרגיש חזקות יותר ביום יום.</p>
+    <p>גם התזונה צריכה להתאים לשלב הזה: מספיק חלבון, סיבים, ארוחות מסודרות ושגרה שמפחיתה תנודות חדות ברעב ובאנרגיה.</p>
+    <h4>עצות פרקטיות לכל גיל</h4>
+    <p>דגש על שגרה: בין אם את צעירה או בוגרת, עקביות מנצחת קיצוניות. אימון יציב 3 פעמים בשבוע עדיף על אקסטרים פעם אחת שנעלם אחרי שבוע.</p>
+    <p>נאמן המטבוליזם: שתייה מספקת ושינה טובה תורמות גם בגיל 20 וגם בגיל 40 להפחתת חשקים ואכילה רגשית.</p>
+    <p>בחירה נכונה של אימון: בחרי סוג אימון שאת אוהבת. כושר לנשים בנתניה, חוגים, ריצה בפארק, פילאטיס או קבוצת כוח - ככל שהאימון מרגיש מתאים יותר, כך קל יותר להתמיד.</p>
+    <p>להתקדם בשלבים: בשנות ה-20 אולי תוכלי לעשות אימון ארוך יותר; בגיל 40 חשוב יותר להקשיב לגוף, לתת מקום להתאוששות, ולשלב גם מתיחות וחיזוק מתון.</p>
+    <h4>קריאה לפעולה</h4>
+    <p>בין אם את בת 20 ובין אם את בת 45, קבוצת אימוני נשים בנתניה יכולה לתת מענה אישי שמתאים לגיל ולצרכים שלך. בואי לפרגן לעצמך חיזוק גוף ונפש, ולנסות אימוני כוח או אירובי מותאמים לנשים.</p>
+    <p>יחד עם נשים כמוך, תגלי שמתמידים בקלות יותר, ושאפשר לשחרר גם את השחיקה של הערב במקום לברוח לעוד חטיף.</p>
+  
+    <div class="article-inline-cta">
+      <h4>רוצה לבנות שגרת אימונים שמתאימה לחיים שלך?</h4>
+      <p>אם את רוצה להתחזק, להתחטב ולהתמיד בלי להתחיל כל פעם מחדש - אפשר להתחיל בצעד קטן.</p>
+      <a class="button" href="https://wa.me/972532260062">שלחי הודעה לרון</a>
+    </div>
+  </article>
+<section class="final-articles-cta" aria-label="שבוע אימונים ניסיון">
+      <div class="container cta-card">
+        <div>
+          <p class="section-kicker">שבוע אימונים ניסיון ב-47 ₪</p>
+          <h2>רוצה לבדוק איך זה מרגיש באימון אמיתי?</h2>
+          <p>שבוע אימונים ניסיון ב-47 ₪ - כדי שתוכלי להכיר את הקבוצה, את הקצב ואת הדרך בלי להתחייב.</p>
+        </div>
+        <a class="button" href="https://wa.me/972532260062?text=היי%20רון,%20אני%20רוצה%20פרטים%20על%20שבוע%20אימונים%20ב-47%20שקלים">אני רוצה שבוע ניסיון</a>
+      </div>
+    </section>
+  </main>
+</div>
+<script>
+(() => {
+  const root = document.querySelector('.ron-articles-page');
+  if (!root) return;
+
+  const articleToggleLinks = Array.from(root.querySelectorAll('.article-nav a[href^="#article-"]'));
+  const articles = Array.from(root.querySelectorAll('.embedded-article[id^="article-"]'));
+  const byId = new Map(articles.map((article) => [article.id, article]));
+
+  const setActiveArticle = (id, shouldScroll = true) => {
+    const target = byId.get(id) || articles;
+    if (!target) return;
+
+    articles.forEach((article) => {
+      article.classList.toggle('is-active', article === target);
+      article.setAttribute('aria-hidden', article === target ? 'false' : 'true');
+    });
+
+    articleToggleLinks.forEach((link) => {
+      link.classList.toggle('is-active', link.getAttribute('href') === '#' + target.id);
+      link.setAttribute('aria-current', link.getAttribute('href') === '#' + target.id ? 'true' : 'false');
+    });
+
+    if (shouldScroll) {
+      window.requestAnimationFrame(() => {
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    }
+  };
+
+  articleToggleLinks.forEach((link) => {
+    link.addEventListener('click', (event) => {
+      event.preventDefault();
+      const id = link.getAttribute('href').slice(1);
+      if (!byId.has(id)) return;
+      history.pushState(null, '', '#' + id);
+      setActiveArticle(id, true);
+    });
+  });
+
+  const initialId = window.location.hash ? window.location.hash.slice(1) : '';
+  setActiveArticle(byId.has(initialId) ? initialId : (articles?.id || ''), Boolean(initialId));
+
+  window.addEventListener('hashchange', () => {
+    const id = window.location.hash ? window.location.hash.slice(1) : '';
+    if (byId.has(id)) setActiveArticle(id, true);
+  });
+})();
+</script>
